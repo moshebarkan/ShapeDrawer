@@ -1,0 +1,9 @@
+##RequiredFiles
+Point.h | point.h -m1
+Point.cpp | point.cpp -m1
+
+##RequiredVS
+
+##Bonus
+
+##ExcludedFiles
